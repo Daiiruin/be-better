@@ -1,0 +1,26 @@
+/* Variables globales du thème Be Better */
+:root {
+  /* Fond */
+  --color-background: #121212;
+  --color-surface: #1e1e1e;
+
+  /* Texte */
+  --color-text: #ffffff;
+  --color-text-secondary: #b0b0b0;
+
+  /* Accent */
+  --color-accent: #ff6f3c;
+  --color-accent-hover: #ff8c42;
+
+  /* Bordures */
+  --radius-default: 8px;
+
+  /* sizing */
+  --sizeLg: 24px;
+  --sizeMd: 16px;
+  --sizeSm: 8px;
+  --sizeXs: 4px;
+
+  /* Spacing */
+  --spacing: 8px 16px;
+}

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Flex } from "../components/atoms/Flex";
 import { useGetProfile } from "../hooks/Profile/useGetProfile";
 import { usePostProfile } from "../hooks/Profile/usePostProfile";
 import Layout from "../layout/Layout";
@@ -24,35 +25,46 @@ export default function ProfilePage() {
 
   return (
     <Layout>
-      <h1>Mon profil</h1>
-      <label>
-        Taille (cm) :
-        <input
-          type="number"
-          value={form.height ?? ""}
-          onChange={(e) => setForm({ ...form, height: Number(e.target.value) })}
-        />
-      </label>
-      <br />
-      <label>
-        Poids actuel (kg) :
-        <input
-          type="number"
-          value={form.weight ?? ""}
-          onChange={(e) => setForm({ ...form, weight: Number(e.target.value) })}
-        />
-      </label>
-      <br />
-      <label>
-        Objectif de poids (kg) :
-        <input
-          type="number"
-          value={form.goal ?? ""}
-          onChange={(e) => setForm({ ...form, goal: Number(e.target.value) })}
-        />
-      </label>
-      <br />
-      <button onClick={handleSave}>Enregistrer</button>
+      <h2>Mon profil</h2>
+      <Flex direction="column" gap={16}>
+        <Flex direction="column" gap={4}>
+          <p>
+            Taille <span className="secondary">cm :</span>
+          </p>
+          <input
+            type="number"
+            value={form.height ?? ""}
+            onChange={(e) =>
+              setForm({ ...form, height: Number(e.target.value) })
+            }
+          />
+        </Flex>
+        <Flex direction="column" gap={4}>
+          <p>
+            Poids actuel <span className="secondary">kg :</span>
+          </p>
+          <input
+            type="number"
+            value={form.weight ?? ""}
+            onChange={(e) =>
+              setForm({ ...form, weight: Number(e.target.value) })
+            }
+          />
+        </Flex>
+        <Flex direction="column" gap={4}>
+          <p>
+            Objectif de poids <span className="secondary">kg</span> :
+          </p>
+          <input
+            type="number"
+            value={form.goal ?? ""}
+            onChange={(e) => setForm({ ...form, goal: Number(e.target.value) })}
+          />
+        </Flex>
+        <button className="primary" onClick={handleSave}>
+          Enregistrer
+        </button>
+      </Flex>
     </Layout>
   );
 }

@@ -7,7 +7,7 @@ type LayoutProps = {
 export default function Layout({ children }: LayoutProps) {
   return (
     <div style={{ paddingBottom: "70px" }}>
-      <main style={{ padding: 20 }}>{children}</main>
+      <main style={{ padding: 24 }}>{children}</main>
       <BottomNav />
     </div>
   );
