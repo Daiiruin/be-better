@@ -2,11 +2,13 @@ import { useEffect, useState } from "react";
 import { Flex } from "../components/atoms/Flex";
 import { useGetProfile } from "../hooks/Profile/useGetProfile";
 import { usePostProfile } from "../hooks/Profile/usePostProfile";
+import { useAuth } from "../hooks/useAuth";
 import Layout from "../layout/Layout";
 
 export default function ProfilePage() {
   const { profile, loading } = useGetProfile();
   const { saveProfile } = usePostProfile();
+  const { logout } = useAuth();
   const [form, setForm] = useState(profile);
 
   // Sync profil récupéré → form local
@@ -63,6 +65,9 @@ export default function ProfilePage() {
         </Flex>
         <button className="primary" onClick={handleSave}>
           Enregistrer
+        </button>
+        <button className="logout" onClick={logout}>
+          Déconnexion
         </button>
       </Flex>
     </Layout>

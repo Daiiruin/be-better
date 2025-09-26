@@ -5,12 +5,14 @@ type FlexProps = {
   direction?: "row" | "column";
   wrap?: boolean;
   gap?: number;
+  style?: React.CSSProperties;
 };
 
 export function Flex(props: FlexProps) {
   return (
     <div
       style={{
+        ...props.style,
         display: "flex",
         justifyContent:
           props.justify === "start"

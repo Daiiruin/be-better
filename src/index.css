@@ -31,6 +31,14 @@ button.primary:hover {
   background-color: var(--color-accent-hover);
 }
 
+button.logout {
+  background-color: transparent;
+  border: 2px solid var(--color-accent);
+  padding: var(--spacing);
+  border-radius: var(--radius-default);
+  color: var(--color-text);
+}
+
 p.primary {
   color: var(--color-text);
 }
@@ -38,6 +46,11 @@ p.primary {
 p.secondary {
   color: var(--color-text-secondary);
   size: var(--sizeMd);
+}
+
+p.error {
+  color: red;
+  font-size: 12px;
 }
 
 span.secondary {
