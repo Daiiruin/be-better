@@ -64,4 +64,5 @@ input {
   border-radius: var(--radius-default);
   padding: var(--spacing);
   border: none;
+  font-size: 16px;
 }
